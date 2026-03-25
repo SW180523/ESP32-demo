@@ -1,0 +1,2 @@
+source E:/TEST/build/bootloader/gdbinit/symbols
+source E:/TEST/build/bootloader/gdbinit/connect

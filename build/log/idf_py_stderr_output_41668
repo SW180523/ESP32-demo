@@ -1,0 +1,3 @@
+Command: ninja defconfig
+warning: BLINK_PERIOD (defined at E:/TEST/components/led/Kconfig.projbuild:19) has leading or trailing whitespace in its prompt
+ninja: error: unknown target 'defconfig', did you mean 'menuconfig'?

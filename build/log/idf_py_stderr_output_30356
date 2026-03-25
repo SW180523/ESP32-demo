@@ -1,0 +1,2 @@
+Command: ninja save-defconfig
+warning: BLINK_PERIOD (defined at E:/TEST/components/led/Kconfig.projbuild:19) has leading or trailing whitespace in its prompt

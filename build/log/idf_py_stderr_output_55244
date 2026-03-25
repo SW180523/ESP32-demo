@@ -1,0 +1,2 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=d:\ESP32_TOOLS\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DSDKCONFIG='e:\TEST\sdkconfig' -DCCACHE_ENABLE=1 E:\TEST
+warning: BLINK_PERIOD (defined at E:/TEST/components/led/Kconfig.projbuild:19) has leading or trailing whitespace in its prompt

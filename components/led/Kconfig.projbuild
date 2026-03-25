@@ -1,0 +1,24 @@
+
+menu "led configuration"
+
+    #定义配置项: LED_ACTIVE（组件使能）
+	config LED_ACTIVE
+        bool "led components enable."
+        default n
+        help
+            "use of configure led component enable."
+
+    #定义配置项: LED_IO_NUM（IO编号）
+    config LED_IO_NUM
+        int "configure LED gpio number."
+        default 2
+        range 0 35
+        depends on LED_ACTIVE
+
+    #定义配置项：BLINK_PERIOD（闪烁周期ms）
+	config BLINK_PERIOD
+        int "configure led blink period(ms). "
+        default 1000
+        depends on LED_ACTIVE
+
+endmenu
